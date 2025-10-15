@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Fashion Store</title>
+    <link rel="icon" type="image/png" href="assests/favicon-32x32.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="deals.css">
+</head>
+
+<body>
+
+    <div class="signup-section">
+        <div class="signup-container">
+            <h2>Create an Account</h2>
+
+            <form class="signup-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" pattern="^[A-Za-z0-9_]{3,20}$"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email"
+                        pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="Enter pasword" required
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*()_\-+={}[\]|\\:;\'<>,.?/~`]).{8,}$"
+                        title="Minimum 8 characters, include uppercase, lowercase, number & special character" />
+
+
+                </div>
+
+                <div class="form-group">
+                    <label for="terms">
+                        <input type="checkbox" id="terms" required>
+                        I agree to the <a href="#">Terms & Conditions</a>
+                    </label>
+                </div>
+
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </div>
+    <div class="backdrop"></div>
+
+    <header class="main-header">
+        <div class="brand"
+            data-info="Your one-stop destination for the latest fashion trends, styles, and inspirations.">
+            <div class="logo">F</div>
+            <div class="brand-title">FASHION<span>Hub</span></div>
+        </div>
+
+
+        <nav class="main-nav">
+            <ul class="main-nav__items">
+                <li class="main-nav__item "><a href="#" class="nav--item"><i
+                            class="fa-solid fa-house nav-icon"></i>Home</a></li>
+                <li class="main-nav__item "><a href="#products" class="nav--item"><i
+                            class="fa-solid fa-store nav-icon"></i>Products</a></li>
+                <li class="main-nav__item "><a href="#contact" class="nav--item"><i
+                            class="fa-solid fa-id-badge nav-icon"></i>Contact</a></li>
+                <li class="main-nav__item nav__item--cta">
+                    <a href="#">Sign Up</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">&#9776;</div>
+    </header>
+
+    <nav class="mobile-nav">
+        <div class="mobile-nav-close">&times;</div>
+        <ul class="mobile-nav__items">
+
+            <li class="mobile-nav__item nav--item"><a href="#">Home</a></li>
+            <li class="mobile-nav__item nav--item"><a href="#products">Products</a></li>
+            <li class="mobile-nav__item nav--item"><a href="#contact">Contact</a></li>
+            <li class="mobile-nav__item nav__item--cta">
+                <a href="#">Sign Up</a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="hero">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="assests/background.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+
+
+            <div class="hero-content">
+                <div class="carousel">
+                    <div class="carousel-item active">
+                        <h1>Style That Speaks</h1>
+                        <p>Trendy outfits for every occasion</p>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                    <div class="carousel-item">
+                        <h1>Unleash Your Inner Fashionista</h1>
+                        <p>Discover our latest collections</p>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                    <div class="carousel-item">
+                        <h1>Elevate Your Style</h1>
+                        <p>Exclusive outfits for every season</p>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active "></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+
+
+
+        <!-- Product Grid -->
+        <section class="products" id="products">
+            <h2>Our Collection</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white-shirt.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white-shirt.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                        <span class="badge-bestseller">Best seller</span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White Plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart" disabled>Sold out</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white-shirt.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                        <span class="badge-soldout">sold out</span>
+
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White Plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white-shirt.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White Plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white-shirt.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White Plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/green_shirt" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Green style Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                        <span class="badge-newarrival">New arrival</span>
+
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/black_pant.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Black Plain Pant</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__overlay">
+                        <h4>Quick View</h4>
+                        <p>Get it by Wednesday Oct 8 2025</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-img">
+                        <img src="assests/white_shirt3.jpeg" alt="Elegant Red Dress">
+                        <span class="wishlist-btn"><i class="fa-solid fa-heart"></i></span>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>White Plain Shirt</h3>
+                        <div class="price-discount">
+                            <span class="discount-percent">44% off</span>
+                            <span class="sale-text">Diwali Sale</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$120</span>
+                            <span class="new-price">$100</span>
+                        </div>
+                        <div class="rating"><i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star selected"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                            <i class="fa-regular fa-star star"></i>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </section>
+
+        <section class="crazy-deals">
+            <div class="deals-grid">
+                <div class="deal">
+                    <img src="assests/deals.jpg" alt="deals">
+                    <div class="deal-content">
+                       <div class="deal-title">
+                        <span class="subtitle">hello</span>
+                        <span>jfnbigfv </span>
+                       </div>
+                        <h2>Minimum 30% off</h2>
+                        <p>jbnidfhtdfnzvjdkf</p>
+                    </div>
+                </div>
+
+              <div class="deal">
+                    <img src="assests/deals1.jpg" alt="deals">
+                    <div class="deal-content">
+                       <div class="deal-title">
+                        <span class="subtitle">hello</span>
+                        <span>jfnbigfv </span>
+                       </div>
+                        <h2>Minimum 30% off</h2>
+                        <p>jbnidfhtdfnzvjdkf</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <img src="assests/deals.jpg" alt="deals">
+                    <div class="deal-content">
+                       <div class="deal-title">
+                        <span class="subtitle">hello</span>
+                        <span>jfnbigfv </span>
+                       </div>
+                        <h2>Minimum 30% off</h2>
+                        <p>jbnidfhtdfnzvjdkf</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <img src="assests/deals1.jpg" alt="deals">
+                    <div class="deal-content">
+                       <div class="deal-title">
+                        <span class="subtitle">hello</span>
+                        <span>jfnbigfv </span>
+                       </div>
+                        <h2>Minimum 30% off</h2>
+                        <p>jbnidfhtdfnzvjdkf</p>
+                    </div>
+                </div>
+                
+                <div class="deal">
+                    <img src="assests/deals.jpg" alt="deals">
+                    <div class="deal-content">
+                       <div class="deal-title">
+                        <span class="subtitle">hello</span>
+                        <span>jfnbigfv </span>
+                       </div>
+                        <h2>Minimum 30% off</h2>
+                        <p>jbnidfhtdfnzvjdkf</p>
+                    </div>
+                </div>
+                
+
+                </div>
+            </div>
+        </section> 
+        <!-- Contact Section -->
+        <section class="contacts" id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <h3>Phone</h3>
+                    <p>+91 123 456 7890</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <h3>Email</h3>
+                    <p>support@example.com</p>
+                </div>
+
+                <div class="contact-card" id="address">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Address</h3>
+                    <p>123 Fashion Street, City, Country</p>
+                </div>
+
+
+            </div>
+
+
+        </section>
+        <button class="scroll-top" id="scrollTopBtn">
+            ⬆
+        </button>
+
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FashionHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
